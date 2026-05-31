@@ -1,0 +1,27 @@
+# Optional secrets if explicit MT5 login is needed
+.env
+.env.*
+!.env.example
+credentials.json
+*credentials*
+*secrets*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Outputs
+*.png
+*.csv
+*.log
